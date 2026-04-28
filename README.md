@@ -10,6 +10,6 @@
 
 ## Batch Renamer
 
-<img src="assest/batchRenamer.png" width = 300>
+<img src="assest/batchRenamerScreenshot.png" width = 300>
 
 * Rename Batches of assets
