@@ -1,4 +1,4 @@
-# Maya Rigging Tool
+# Maya Batch Renaming Tool
 ------------------------------
 
 ## Tech Stack
@@ -8,8 +8,8 @@
 | Pyside |     6     |
 | Maya   |  >=2025   |
 
-## Limb Rigger
+## Batch Renamer
 
-<img src="assest/limbRiggerScreenshot.png" width = 300>
+<img src="assest/batchRenamer.png" width = 300>
 
-* Rig arms and legs with ikfk blend
+* Rename Batches of assets
